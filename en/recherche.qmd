@@ -17,7 +17,7 @@ Select a research area to view related publications and research topics.
 
 **Research topics and projects**
 
-Wave propagation, acoustic characterisation and numerical methods.
+Wave propagation, acoustic characterisation and numerical methods. Current work explores shallow-water systems, well-balanced schemes and urban runoff simulation.
 
 ## Mathematical modelling in health
 
@@ -53,11 +53,17 @@ Grazing system dynamics, bifurcations and control strategies.
 
 **Related publications**
 
-No publications currently indexed in this area.
+Developing work is described on the Projects page.
 
 **Research topics and projects**
 
-Developing research direction: PINNs, Deep Galerkin and hybrid approaches for health and environmental systems.
+Developing research direction: PINNs, Deep Galerkin, inverse problems, identifiability, parameter estimation and hybrid methods for PDEs and compartmental models.
+
+## Data science and energy
+
+**Developing research direction**
+
+Prepaid electricity purchase behaviour, longitudinal customer profiling, anomaly detection informed by tariff and accounting constraints, and decision support. Non-public data and results are not shared on this website.
 
 :::
 

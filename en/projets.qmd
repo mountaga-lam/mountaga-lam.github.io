@@ -3,60 +3,32 @@ title: "Research projects"
 lang: en
 ---
 
-This page presents my documented research,
-emerging scientific directions and collaborations.
+## Developing research programme
 
-::: {.panel-tabset}
+**Scientific Machine Learning for Health and Environmental Systems (SciML-HES)**
 
-## Documented research
+This research programme connects numerical analysis, inverse problems and data science. It builds on my work in mathematical modelling and also extends to energy systems.
 
-### Mathematical modelling of infectious diseases
+## Hydraulics and environment
 
-Mathematical analysis of epidemiological models
-for meningitis, poliomyelitis and HIV.
+Development and validation of numerical methods for shallow-water equations, preservation of steady states, urban runoff simulation and use of topographic data. The aim is to connect physical models, observations and learning methods.
 
-Research topics include qualitative analysis,
-epidemic thresholds, parameter estimation
-and intervention strategies.
+## Inverse problems and scientific machine learning
 
-[View publications](publications.qmd)
+Identifiability, sensitivity and parameter estimation in nonlinear models. Comparison of PINNs and classical numerical methods, particularly for porous media and epidemiological models.
 
-### Dynamical systems and optimal control
+## Population dynamics and health
 
-Mathematical analysis of population models,
-grazing systems and resource-management strategies.
+Qualitative analysis of population models, critical thresholds, stability and optimal control. Developing work includes Beverton–Holt-type models and parameter identification in malaria transmission models.
 
-[View publications](publications.qmd)
+## Energy and decision support
 
-## Emerging research directions
+Statistical modelling of electricity purchase behaviour, anomaly detection informed by domain constraints, and decision-support tools. This applied research direction combines statistics, machine learning and operational applications.
 
-### Scientific Machine Learning for Health
-### and Environmental Systems
+## Collaboration and reproducibility
 
-Development of a research direction combining
-numerical methods, mathematical modelling
-and scientific machine learning.
+These directions are pursued through academic collaboration and research supervision. Names of partners in non-public projects, manuscripts in preparation and restricted data will only be shared following appropriate approval.
 
-**Topics of interest:**
+Published work is listed in the [bibliography](publications.qmd). Open research resources may be shared through [GitHub](https://github.com/mountaga-lam).
 
-- Physics-Informed Neural Networks (PINNs).
-- Deep Galerkin Method (DGM).
-- Hybrid models for health systems.
-- Hydrological and environmental modelling.
-- Analysis and prediction of complex phenomena.
-
-These research directions are not presented
-as funded or completed projects.
-
-## Collaborations
-
-### Interdisciplinary research and training
-
-Participation in collaborations involving
-mathematical modelling, biostatistics
-and applications to health systems.
-
-Partners, timelines and outcomes will be
-documented after verification of public information.
-
-:::
+*The directions above are not presented as funded projects or already validated results.*

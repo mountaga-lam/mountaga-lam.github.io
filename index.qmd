@@ -10,21 +10,30 @@ Laboratoire de Mathématiques Appliquées
 Faculté des Sciences et Techniques  
 Université Cheikh Anta Diop de Dakar (UCAD)
 
-Mes activités de recherche portent sur l'analyse numérique,
-les équations aux dérivées partielles, la modélisation
-mathématique et le calcul scientifique, avec des applications
-notamment dans les domaines de la santé et de l'environnement.
+Mes travaux s’inscrivent à l’interface des mathématiques appliquées, du calcul scientifique et de la science des données. Je développe des méthodes de modélisation, d’analyse numérique et d’identification de paramètres, avec un intérêt particulier pour le *Scientific Machine Learning* (SciML).
 
-Je m'intéresse également au *Scientific Machine Learning*,
-à l'interface entre les méthodes numériques et
-l'apprentissage automatique.
+## Axes de recherche
 
-## Domaines de recherche
+::: {.research-grid}
+::: {.research-card}
+### Analyse numérique et EDP
+Schémas de volumes finis, systèmes hyperboliques, hydraulique et modélisation des inondations urbaines.
+:::
+::: {.research-card}
+### Scientific Machine Learning et problèmes inverses
+PINNs, identifiabilité, estimation de paramètres et méthodes hybrides.
+:::
+::: {.research-card}
+### Biomathématiques et santé publique
+Dynamique des populations, bifurcations, contrôle optimal et épidémiologie.
+:::
+::: {.research-card}
+### Data Science et systèmes énergétiques
+Analyse statistique, détection d’anomalies et aide à la décision.
+:::
+:::
 
-- Analyse numérique et équations aux dérivées partielles
-- Modélisation mathématique en santé
-- Systèmes dynamiques et contrôle optimal
-- Scientific Machine Learning
+[Découvrir mes recherches](recherche.qmd) · [Projets en développement](projets.qmd)
 
 ## Activités académiques
 
@@ -37,4 +46,5 @@ l'encadrement de travaux de recherche et la participation
 [ORCID](https://orcid.org/0000-0002-8761-4835) ·
 [Google Scholar](https://scholar.google.com/citations?user=OUUQF_EAAAAJ) ·
 [ResearchGate](https://www.researchgate.net/profile/Lam-Mountaga) ·
-[LinkedIn](https://www.linkedin.com/in/mountaga-lam-488aa62b3/)
+[LinkedIn](https://www.linkedin.com/in/mountaga-lam-488aa62b3/) ·
+[GitHub](https://github.com/mountaga-lam)

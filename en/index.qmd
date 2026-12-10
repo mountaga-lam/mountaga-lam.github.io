@@ -10,21 +10,30 @@ Applied Mathematics Laboratory
 Faculty of Science and Technology  
 Cheikh Anta Diop University of Dakar (UCAD)
 
-My research focuses on numerical analysis,
-partial differential equations, mathematical modelling
-and scientific computing, with applications
-particularly in health and environmental sciences.
-
-I am also interested in *Scientific Machine Learning*,
-at the intersection of numerical methods
-and machine learning.
+My research lies at the intersection of applied mathematics, scientific computing and data science. I develop methods for mathematical modelling, numerical analysis and parameter identification, with a particular interest in *Scientific Machine Learning* (SciML).
 
 ## Research areas
 
-- Numerical analysis and partial differential equations
-- Mathematical modelling in health sciences
-- Dynamical systems and optimal control
-- Scientific Machine Learning
+::: {.research-grid}
+::: {.research-card}
+### Numerical analysis and PDEs
+Finite volume schemes, hyperbolic systems, hydraulics and urban flood modelling.
+:::
+::: {.research-card}
+### Scientific Machine Learning and inverse problems
+PINNs, identifiability, parameter estimation and hybrid methods.
+:::
+::: {.research-card}
+### Mathematical biology and public health
+Population dynamics, bifurcations, optimal control and epidemiology.
+:::
+::: {.research-card}
+### Data science and energy systems
+Statistical analysis, anomaly detection and decision support.
+:::
+:::
+
+[Explore my research](recherche.qmd) · [Developing projects](projets.qmd)
 
 ## Academic activities
 
@@ -36,4 +45,5 @@ teaching, research supervision and scientific collaborations.
 [ORCID](https://orcid.org/0000-0002-8761-4835) ·
 [Google Scholar](https://scholar.google.com/citations?user=OUUQF_EAAAAJ) ·
 [ResearchGate](https://www.researchgate.net/profile/Lam-Mountaga) ·
-[LinkedIn](https://www.linkedin.com/in/mountaga-lam-488aa62b3/)
+[LinkedIn](https://www.linkedin.com/in/mountaga-lam-488aa62b3/) ·
+[GitHub](https://github.com/mountaga-lam)

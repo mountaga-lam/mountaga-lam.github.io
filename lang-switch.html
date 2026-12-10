@@ -1,21 +1,13 @@
 <script>
 document.addEventListener("DOMContentLoaded", function () {
   const pathname = window.location.pathname;
-  const english = /\\/en\\//.test(pathname);
+  const english = /\/en\//.test(pathname);
   const filename = pathname.split("/").pop() || "index.html";
   const root = new URL(english ? "../" : "./", window.location.href);
-
   document.querySelectorAll("nav.navbar a").forEach(function(a) {
     const label = a.textContent.trim();
-
     if (label !== "FR" && label !== "EN") return;
-
-    const destination = label === "EN"
-      ? "en/" + filename
-      : filename;
-
-    a.href = new URL(destination, root).href;
-
+    a.href = new URL((label === "EN" ? "en/" : "") + filename, root).href;
     const active = english ? label === "EN" : label === "FR";
     a.classList.toggle("langue-active", active);
     if (active) a.setAttribute("aria-current", "page");

@@ -1,0 +1,9 @@
+/_site/
+/.quarto/
+/.freeze/
+/_freeze/
+.DS_Store
+.Rhistory
+.env
+*.zip
+sauvegarde*/

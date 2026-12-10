@@ -17,7 +17,7 @@ Sélectionnez un axe pour consulter ses publications et ses thématiques associ�
 
 **Travaux, projets et orientations associés**
 
-Propagation des ondes, caractérisation acoustique et méthodes numériques.
+Propagation des ondes, caractérisation acoustique et méthodes numériques. Les travaux actuels explorent les systèmes de Saint-Venant, les schémas préservant les équilibres et la simulation du ruissellement urbain.
 
 ## Modélisation mathématique en santé
 
@@ -53,11 +53,17 @@ Dynamique des systèmes de pâturage, bifurcations et stratégies de contrôle.
 
 **Publications associées**
 
-Aucune publication actuellement indexée dans cet axe.
+Les travaux en développement sont présentés dans la rubrique Projets.
 
 **Travaux, projets et orientations associés**
 
-Orientation scientifique en développement : PINNs, Deep Galerkin et approches hybrides pour la santé et l'environnement.
+Orientation en développement : PINNs, Deep Galerkin, problèmes inverses, identifiabilité, estimation de paramètres et méthodes hybrides pour les EDP et les modèles compartimentaux.
+
+## Data Science et énergie
+
+**Orientation en développement**
+
+Analyse des comportements d’achat d’électricité prépayée, segmentation longitudinale, détection d’anomalies sous contraintes tarifaires et comptables, et valorisation des modèles par des outils d’aide à la décision. Les données et résultats non publics ne sont pas diffusés sur ce site.
 
 :::
 

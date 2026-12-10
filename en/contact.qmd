@@ -11,4 +11,5 @@ lang: en
 [ORCID](https://orcid.org/0000-0002-8761-4835) ·
 [Google Scholar](https://scholar.google.com/citations?user=OUUQF_EAAAAJ) ·
 [ResearchGate](https://www.researchgate.net/profile/Lam-Mountaga) ·
-[LinkedIn](https://www.linkedin.com/in/mountaga-lam-488aa62b3/)
+[LinkedIn](https://www.linkedin.com/in/mountaga-lam-488aa62b3/) ·
+[GitHub](https://github.com/mountaga-lam)

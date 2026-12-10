@@ -48,7 +48,7 @@ h1.title {
   gap: 12px;
   font-weight: 700;
 }
-\n
+
 /* Photographie dans l'en-tête */
 .navbar .navbar-logo {
     height: 90px !important;
@@ -67,3 +67,8 @@ h1.title {
     font-size: 1.35rem;
     font-weight: 600;
 }
+
+.research-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1.2rem 0;}
+.research-card {border:1px solid #dce3e9;border-left:3px solid #315b7c;padding:1rem;border-radius:5px;}
+.research-card h3 {font-size:1.05rem;color:#244864;margin-top:0;}
+@media(max-width:650px){.research-grid{grid-template-columns:1fr;}}

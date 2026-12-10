@@ -3,61 +3,32 @@ title: "Projets de recherche"
 lang: fr
 ---
 
-Cette rubrique présente mes travaux de recherche,
-mes orientations scientifiques et mes collaborations.
+## Programme scientifique en développement
 
-::: {.panel-tabset}
+**Scientific Machine Learning for Health and Environmental Systems (SciML-HES)**
 
-## Travaux documentés
+Ce programme de travail articule l’analyse numérique, les problèmes inverses et la science des données. Il prolonge mes travaux en modélisation mathématique et s’ouvre également aux systèmes énergétiques.
 
-### Modélisation mathématique des maladies infectieuses
+## Hydraulique et environnement
 
-Étude de modèles épidémiologiques appliqués à la
-méningite, à la poliomyélite et au VIH.
+Développement et validation de méthodes numériques pour les équations de Saint-Venant, préservation des états d’équilibre, simulation du ruissellement urbain et exploitation de données topographiques. L’objectif est de rapprocher modèles physiques, observations et méthodes d’apprentissage.
 
-Les travaux concernent notamment l'analyse qualitative
-des modèles, les seuils épidémiologiques, l'estimation
-des paramètres et les stratégies d'intervention.
+## Problèmes inverses et apprentissage scientifique
 
-[Consulter les publications](publications.qmd)
+Étude de l’identifiabilité, de la sensibilité et de l’estimation des paramètres dans des modèles non linéaires. Comparaison des PINNs et des méthodes numériques classiques, notamment pour les milieux poreux et les modèles épidémiologiques.
 
-### Systèmes dynamiques et contrôle optimal
+## Dynamique des populations et santé
 
-Analyse mathématique de modèles de populations,
-de systèmes de pâturage et de stratégies
-de gestion des ressources.
+Analyse qualitative des modèles de population, seuils critiques, stabilité et contrôle optimal. Les travaux en développement concernent notamment les modèles de type Beverton–Holt et l’identification des paramètres de modèles de transmission du paludisme.
 
-[Consulter les publications](publications.qmd)
+## Énergie et aide à la décision
 
-## Nouvelles orientations
+Modélisation statistique des comportements d’achat d’électricité, détection d’anomalies intégrant les contraintes métier et conception d’outils décisionnels. Cette orientation de recherche appliquée associe méthodes statistiques, apprentissage et valorisation opérationnelle.
 
-### Scientific Machine Learning for Health
-### and Environmental Systems
+## Collaborations et reproductibilité
 
-Développement d'une orientation de recherche
-associant méthodes numériques, modèles mathématiques
-et apprentissage automatique scientifique.
+Ces orientations sont développées en lien avec des collaborations académiques et des travaux d’encadrement. Les noms des partenaires de projets non publics, les manuscrits en préparation et les données restreintes seront communiqués uniquement après validation appropriée.
 
-**Thématiques explorées :**
+Les travaux publiés sont recensés dans la [bibliographie](publications.qmd). Les ressources ouvertes pourront être diffusées via [GitHub](https://github.com/mountaga-lam).
 
-- Physics-Informed Neural Networks (PINNs).
-- Deep Galerkin Method (DGM).
-- Modèles hybrides pour les systèmes de santé.
-- Modélisation hydrologique et environnementale.
-- Analyse et prédiction de phénomènes complexes.
-
-Ces orientations ne sont pas présentées
-comme des projets financés ou achevés.
-
-## Collaborations
-
-### Recherche et formation interdisciplinaires
-
-Participation à des collaborations autour de
-la modélisation mathématique, de la biostatistique
-et des applications aux systèmes de santé.
-
-Les partenaires, périodes et résultats seront
-précisés après validation des informations publiques.
-
-:::
+*Les orientations ci-dessus ne sont pas présentées comme des projets financés ou des résultats déjà validés.*
