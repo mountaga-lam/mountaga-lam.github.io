@@ -1,0 +1,34 @@
+---
+title: "Parcours / CV"
+lang: fr
+---
+
+## Parcours académique
+
+Je suis enseignant-chercheur en mathématiques appliquées
+à l'Université Cheikh Anta Diop de Dakar (UCAD).
+
+Titulaire d'un doctorat en sciences de l'ingénieur,
+spécialité analyse numérique, obtenu à l'Université
+de Tours en 2008, mes activités portent sur
+l'enseignement, la recherche et l'encadrement
+en mathématiques appliquées.
+
+Mes domaines scientifiques comprennent notamment
+l'analyse numérique, les équations aux dérivées
+partielles, la modélisation mathématique et
+le Scientific Machine Learning.
+
+## Responsabilités universitaires
+
+Parallèlement à mes activités académiques,
+j'exerce les fonctions de directeur de la
+Direction des Données Décisionnelles et
+Institutionnelles (3DI) de l'UCAD.
+
+[Site officiel de la 3DI](https://statistiques.ucad.sn/)
+
+## Curriculum vitae
+
+Les versions française et anglaise de mon CV
+seront disponibles prochainement.

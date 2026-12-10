@@ -1,0 +1,62 @@
+---
+title: "Research projects"
+lang: en
+---
+
+This page presents my documented research,
+emerging scientific directions and collaborations.
+
+::: {.panel-tabset}
+
+## Documented research
+
+### Mathematical modelling of infectious diseases
+
+Mathematical analysis of epidemiological models
+for meningitis, poliomyelitis and HIV.
+
+Research topics include qualitative analysis,
+epidemic thresholds, parameter estimation
+and intervention strategies.
+
+[View publications](publications.qmd)
+
+### Dynamical systems and optimal control
+
+Mathematical analysis of population models,
+grazing systems and resource-management strategies.
+
+[View publications](publications.qmd)
+
+## Emerging research directions
+
+### Scientific Machine Learning for Health
+### and Environmental Systems
+
+Development of a research direction combining
+numerical methods, mathematical modelling
+and scientific machine learning.
+
+**Topics of interest:**
+
+- Physics-Informed Neural Networks (PINNs).
+- Deep Galerkin Method (DGM).
+- Hybrid models for health systems.
+- Hydrological and environmental modelling.
+- Analysis and prediction of complex phenomena.
+
+These research directions are not presented
+as funded or completed projects.
+
+## Collaborations
+
+### Interdisciplinary research and training
+
+Participation in collaborations involving
+mathematical modelling, biostatistics
+and applications to health systems.
+
+Partners, timelines and outcomes will be
+documented after verification of public information.
+
+:::

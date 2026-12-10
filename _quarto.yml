@@ -1,0 +1,86 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - parcours.qmd
+    - recherche.qmd
+    - publications.qmd
+    - encadrement.qmd
+    - enseignements.qmd
+    - projets.qmd
+    - contact.qmd
+    - en/index.qmd
+    - en/parcours.qmd
+    - en/recherche.qmd
+    - en/publications.qmd
+    - en/encadrement.qmd
+    - en/enseignements.qmd
+    - en/projets.qmd
+    - en/contact.qmd
+
+website:
+  title: "Mountaga LAM"
+  search: true
+  navbar:
+    logo: images/image.JPG
+    logo-alt: "Mountaga LAM"
+    background: light
+    right:
+      - text: "FR"
+        href: index.qmd
+      - text: "EN"
+        href: en/index.qmd
+  sidebar:
+    - id: fr
+      style: "docked"
+      background: "light"
+      collapse-level: 1
+      contents:
+        - text: "Accueil"
+          href: index.qmd
+        - text: "Parcours / CV"
+          href: parcours.qmd
+        - text: "Recherche"
+          href: recherche.qmd
+        - text: "Publications"
+          href: publications.qmd
+        - text: "Encadrements"
+          href: encadrement.qmd
+        - text: "Enseignements"
+          href: enseignements.qmd
+        - text: "Projets"
+          href: projets.qmd
+        - text: "Contact"
+          href: contact.qmd
+    - id: en
+      style: "docked"
+      background: "light"
+      collapse-level: 1
+      contents:
+        - text: "Home"
+          href: en/index.qmd
+        - text: "Academic Profile / CV"
+          href: en/parcours.qmd
+        - text: "Research"
+          href: en/recherche.qmd
+        - text: "Publications"
+          href: en/publications.qmd
+        - text: "Supervision"
+          href: en/encadrement.qmd
+        - text: "Teaching"
+          href: en/enseignements.qmd
+        - text: "Projects"
+          href: en/projets.qmd
+        - text: "Contact"
+          href: en/contact.qmd
+
+format:
+  html:
+    theme: cosmo
+    css: site-style.css
+    include-after-body: lang-switch.html
+    toc: true
+
+execute:
+  freeze: auto

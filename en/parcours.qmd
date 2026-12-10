@@ -1,0 +1,33 @@
+---
+title: "Academic Profile / CV"
+lang: en
+---
+
+## Academic background
+
+I am an academic researcher in Applied Mathematics
+at Cheikh Anta Diop University of Dakar (UCAD).
+
+I hold a PhD in Engineering Sciences,
+specialising in Numerical Analysis,
+from the University of Tours (2008).
+
+My academic work includes teaching, research
+and supervision in applied mathematics.
+
+My scientific interests include numerical analysis,
+partial differential equations, mathematical modelling
+and Scientific Machine Learning.
+
+## University responsibilities
+
+Alongside my academic activities, I serve as Director
+of the Institutional and Decision Data Directorate
+(3DI) at UCAD.
+
+[Official 3DI website](https://statistiques.ucad.sn/)
+
+## Curriculum vitae
+
+French and English versions of my CV
+will be available soon.

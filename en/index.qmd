@@ -1,0 +1,39 @@
+---
+title: "Mountaga LAM"
+lang: en
+toc: false
+---
+
+**Associate Professor**
+
+Applied Mathematics Laboratory  
+Faculty of Science and Technology  
+Cheikh Anta Diop University of Dakar (UCAD)
+
+My research focuses on numerical analysis,
+partial differential equations, mathematical modelling
+and scientific computing, with applications
+particularly in health and environmental sciences.
+
+I am also interested in *Scientific Machine Learning*,
+at the intersection of numerical methods
+and machine learning.
+
+## Research areas
+
+- Numerical analysis and partial differential equations
+- Mathematical modelling in health sciences
+- Dynamical systems and optimal control
+- Scientific Machine Learning
+
+## Academic activities
+
+My academic activities include undergraduate and graduate
+teaching, research supervision and scientific collaborations.
+
+## Scientific profiles
+
+[ORCID](https://orcid.org/0000-0002-8761-4835) ·
+[Google Scholar](https://scholar.google.com/citations?user=OUUQF_EAAAAJ) ·
+[ResearchGate](https://www.researchgate.net/profile/Lam-Mountaga) ·
+[LinkedIn](https://www.linkedin.com/in/mountaga-lam-488aa62b3/)

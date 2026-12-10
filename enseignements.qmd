@@ -1,0 +1,48 @@
+---
+title: "Enseignements"
+lang: fr
+---
+
+Mes enseignements à l'Université Cheikh Anta Diop
+de Dakar couvrent l'analyse mathématique,
+l'analyse numérique, la modélisation et
+les méthodes de science des données.
+
+## Licence
+
+| Enseignement | Niveau |
+|---|---|
+| Analyse 1 et Analyse 2 | Licence 1 |
+| Analyse 3 et Analyse 4 | Licence 2 |
+| Analyse numérique matricielle | Licence 3 |
+| Systèmes dynamiques | Licence 3, Biomathématiques–Bioinformatique |
+
+## Master
+
+| Enseignement | Formation |
+|---|---|
+| Équations différentielles ordinaires et applications | M1 Biomathématiques–Bioinformatique |
+| Modèles déterministes en épidémiologie | M1 Biomathématiques–Bioinformatique |
+| Modélisation en finance : méthodes numériques de Black–Scholes | M2 Mathématiques appliquées |
+| Simulation numérique par éléments finis | M2 Mathématiques appliquées |
+| Analyse de données avec Python | M2 Probabilités et Statistique |
+
+## Approche pédagogique
+
+Mes enseignements associent cours théoriques,
+travaux dirigés, travaux pratiques et
+applications numériques.
+
+En analyse de données, les étudiants travaillent
+notamment avec Python, NumPy, Pandas,
+Matplotlib et des notebooks Jupyter.
+
+## Supports pédagogiques
+
+Des ressources pédagogiques sélectionnées
+pourront être mises à disposition progressivement.
+
+*Les enseignements sont documentés notamment
+par mon dossier pédagogique CAMES 2017–2020.
+Le cours d'analyse de données correspond
+à l'année universitaire 2024–2025.*

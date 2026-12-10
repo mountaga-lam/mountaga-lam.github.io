@@ -1,0 +1,64 @@
+---
+title: "Research"
+lang: en
+---
+
+Select a research area to view related publications and research topics.
+
+::: {.panel-tabset}
+
+## Numerical analysis and PDEs
+
+**Related publications**
+
+- Acoustic wave transmission through piezoelectric structured materials. [DOI](https://doi.org/10.1016/j.ultras.2008.11.001)
+- Piezoelectric material characterization by acoustic methods. [DOI](https://doi.org/10.1007/978-3-540-89105-5_25)
+- 12F-5 Transmission of Acoustic Plane Waves through Multilayered Piezoelectric Plates. [DOI](https://doi.org/10.1109/ULTSYM.2007.297)
+
+**Research topics and projects**
+
+Wave propagation, acoustic characterisation and numerical methods.
+
+## Mathematical modelling in health
+
+**Related publications**
+
+- Bifurcation analysis in a serogroup a meningococcal infection model. [DOI](https://doi.org/10.28919/cmbn/3760)
+- Theoretical assessment of the impact of desert aerosols on the dynamical transmission of meningitidis serogroup A. [DOI](https://doi.org/10.1142/S1793524519500608)
+- Parameter and state estimation in a Neisseria meningitidis model: A study case of Niger. [DOI](https://doi.org/10.1063/1.4971783)
+- Theoretical assessment of the impact of environmental contamination on the dynamical transmission of polio. [DOI](https://doi.org/10.1142/S1793524519500128)
+- OPV Virus Evolution: Assessing the Risk of cVDPV Outbreak. [DOI](https://doi.org/10.1007/978-3-030-57336-2_7)
+- Contact Vaccination Study Using Edge Based Compartmental Model (EBCM) and Stochastic Simulation: An Application to Oral Poliovirus Vaccine (OPV). [DOI](https://doi.org/10.1007/978-3-030-46306-9_6)
+- Optimal intervention strategies of a SI-HIV models with differential infectivity and time delays. [DOI](https://doi.org/10.3934/dcdsb.2020035)
+- Optimal intervention strategies of staged progression HIV infections through an age-structured model with probabilities of ART drop out. [DOI](https://doi.org/10.1051/mmnp/2021024)
+
+**Research topics and projects**
+
+Epidemiological modelling of meningitis, poliomyelitis and HIV.
+
+## Dynamical systems and optimal control
+
+**Related publications**
+
+- Optimal Strategy in a Two Resources Two Consumers Grazing Model. [DOI](https://doi.org/10.1007/s12591-023-00647-w)
+- Hopf bifurcation in a grazing system with two delays. [DOI](https://doi.org/10.1016/j.matcom.2019.02.006)
+- Local Bifurcations and Optimal Theory in a Delayed Predator–Prey Model with Threshold Prey Harvesting. [DOI](https://doi.org/10.1142/S0218127415400155)
+- Hopf Bifurcation in a Delayed Herd Harvesting Model and Herbivory Optimization Hypothesis. [DOI](https://doi.org/10.1007/978-3-030-23433-1_22)
+
+**Research topics and projects**
+
+Grazing system dynamics, bifurcations and control strategies.
+
+## Scientific Machine Learning
+
+**Related publications**
+
+No publications currently indexed in this area.
+
+**Research topics and projects**
+
+Developing research direction: PINNs, Deep Galerkin and hybrid approaches for health and environmental systems.
+
+:::
+
+[Full bibliography](publications.qmd)

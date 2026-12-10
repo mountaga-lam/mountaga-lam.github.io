@@ -1,0 +1,118 @@
+---
+title: "Encadrements scientifiques"
+lang: fr
+---
+
+Travaux universitaires soutenus et recensés dans l'annuaire des chercheurs de l'UCAD.
+
+::: {.panel-tabset}
+
+## Doctorats
+
+### Alpha Oumar BAH — 2022
+
+**Contribution à la modélisation, analyse et simulation des épidémies de méningite dans la ceinture de l’Afrique**
+
+*Soutenance : 06/05/2022*
+
+
+<!-- DEBUT PUBLICATIONS ASSOCIEES -->
+
+**Publications associées (co-signées)**
+
+- Theoretical assessment of the impact of desert aerosols on the dynamical transmission of meningitidis serogroup A. [DOI](https://doi.org/10.1142/S1793524519500608)
+
+<!-- FIN PUBLICATIONS ASSOCIEES -->
+
+### Coura BALDÉ — 2022
+
+**Contribution à la modélisation, l’analyse et la simulation de la dynamique de la polio**
+
+*Soutenance : 06/05/2022*
+
+
+<!-- DEBUT PUBLICATIONS ASSOCIEES -->
+
+**Publications associées (co-signées)**
+
+- Theoretical assessment of the impact of environmental contamination on the dynamical transmission of polio. [DOI](https://doi.org/10.1142/S1793524519500128)
+- OPV Virus Evolution: Assessing the Risk of cVDPV Outbreak. [DOI](https://doi.org/10.1007/978-3-030-57336-2_7)
+- Contact Vaccination Study Using Edge Based Compartmental Model (EBCM) and Stochastic Simulation: An Application to Oral Poliovirus Vaccine (OPV). [DOI](https://doi.org/10.1007/978-3-030-46306-9_6)
+
+<!-- FIN PUBLICATIONS ASSOCIEES -->
+
+### Mboya BA — 2021
+
+**Modélisation, Analyse et Simulation du VIH/SIDA**
+
+*Soutenance : 22/02/2021*
+
+
+<!-- DEBUT PUBLICATIONS ASSOCIEES -->
+
+**Publications associées (co-signées)**
+
+- Optimal intervention strategies of a SI-HIV models with differential infectivity and time delays. [DOI](https://doi.org/10.3934/dcdsb.2020035)
+- Optimal intervention strategies of staged progression HIV infections through an age-structured model with probabilities of ART drop out. [DOI](https://doi.org/10.1051/mmnp/2021024)
+
+<!-- FIN PUBLICATIONS ASSOCIEES -->
+
+### Abdoulaye MENDY — 2019
+
+**Modélisation et analyse mathématique du Pastoralisme en zone sahélienne**
+
+*Soutenance : 20/11/2019*
+
+
+<!-- DEBUT PUBLICATIONS ASSOCIEES -->
+
+**Publications associées (co-signées)**
+
+- Local Bifurcations and Optimal Theory in a Delayed Predator–Prey Model with Threshold Prey Harvesting. [DOI](https://doi.org/10.1142/S0218127415400155)
+- Hopf bifurcation in a grazing system with two delays. [DOI](https://doi.org/10.1016/j.matcom.2019.02.006)
+- Hopf Bifurcation in a Delayed Herd Harvesting Model and Herbivory Optimization Hypothesis. [DOI](https://doi.org/10.1007/978-3-030-23433-1_22)
+- Optimal Strategy in a Two Resources Two Consumers Grazing Model. [DOI](https://doi.org/10.1007/s12591-023-00647-w)
+
+<!-- FIN PUBLICATIONS ASSOCIEES -->
+
+## Masters
+
+### Halimatou TRAORÉ — 2024
+
+**Étude de la résolution du problème de Riemann pour les systèmes hyperboliques**
+
+*Soutenance : 20/03/2024*
+
+### Samba NIANG — 2024
+
+**Modélisation et simulation numérique du ruissellement d'eau de pluie**
+
+*Soutenance : 20/03/2024*
+
+### Mamadou DIALLO — 2022
+
+**Méthode de Galerkin profond : Deep Galerkin Method (DGM)**
+
+*Soutenance : 08/04/2022*
+
+### Aly SÈNE — 2022
+
+**Analyse numérique et simulation de systèmes de réaction diffusion fractionnaire**
+
+*Soutenance : 08/04/2022*
+
+### Jean Michel Amath SARR — 2018
+
+**Introduction à l’apprentissage automatique et aux réseaux de neurones artificiels**
+
+*Soutenance : 13/04/2018*
+
+### Samson KWIZERA — 2018
+
+**Modélisation par éléments finis d’une dynamique des populations dans un domaine réaliste**
+
+*Soutenance : 13/04/2018*
+
+:::
+
+[Source : Annuaire institutionnel UCAD](https://annuairechercheurs.ucad.sn/mountaga.lam)

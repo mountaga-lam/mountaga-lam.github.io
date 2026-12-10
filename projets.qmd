@@ -1,0 +1,63 @@
+---
+title: "Projets de recherche"
+lang: fr
+---
+
+Cette rubrique présente mes travaux de recherche,
+mes orientations scientifiques et mes collaborations.
+
+::: {.panel-tabset}
+
+## Travaux documentés
+
+### Modélisation mathématique des maladies infectieuses
+
+Étude de modèles épidémiologiques appliqués à la
+méningite, à la poliomyélite et au VIH.
+
+Les travaux concernent notamment l'analyse qualitative
+des modèles, les seuils épidémiologiques, l'estimation
+des paramètres et les stratégies d'intervention.
+
+[Consulter les publications](publications.qmd)
+
+### Systèmes dynamiques et contrôle optimal
+
+Analyse mathématique de modèles de populations,
+de systèmes de pâturage et de stratégies
+de gestion des ressources.
+
+[Consulter les publications](publications.qmd)
+
+## Nouvelles orientations
+
+### Scientific Machine Learning for Health
+### and Environmental Systems
+
+Développement d'une orientation de recherche
+associant méthodes numériques, modèles mathématiques
+et apprentissage automatique scientifique.
+
+**Thématiques explorées :**
+
+- Physics-Informed Neural Networks (PINNs).
+- Deep Galerkin Method (DGM).
+- Modèles hybrides pour les systèmes de santé.
+- Modélisation hydrologique et environnementale.
+- Analyse et prédiction de phénomènes complexes.
+
+Ces orientations ne sont pas présentées
+comme des projets financés ou achevés.
+
+## Collaborations
+
+### Recherche et formation interdisciplinaires
+
+Participation à des collaborations autour de
+la modélisation mathématique, de la biostatistique
+et des applications aux systèmes de santé.
+
+Les partenaires, périodes et résultats seront
+précisés après validation des informations publiques.
+
+:::

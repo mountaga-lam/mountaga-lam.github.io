@@ -1,0 +1,46 @@
+---
+title: "Teaching"
+lang: en
+---
+
+My teaching at Cheikh Anta Diop University of Dakar
+covers mathematical analysis, numerical methods,
+mathematical modelling and data science.
+
+## Undergraduate courses
+
+| Course | Level |
+|---|---|
+| Mathematical Analysis 1 and 2 | Undergraduate Year 1 |
+| Mathematical Analysis 3 and 4 | Undergraduate Year 2 |
+| Numerical Matrix Analysis | Undergraduate Year 3 |
+| Dynamical Systems | Undergraduate Year 3, Biomathematics and Bioinformatics |
+
+## Master's courses
+
+| Course | Programme |
+|---|---|
+| Ordinary Differential Equations and Applications | M1 Biomathematics and Bioinformatics |
+| Deterministic Models in Epidemiology | M1 Biomathematics and Bioinformatics |
+| Financial Modelling: Numerical Methods for Black–Scholes | M2 Applied Mathematics |
+| Finite Element Numerical Simulation | M2 Applied Mathematics |
+| Data Analysis with Python | M2 Probability and Statistics |
+
+## Teaching approach
+
+My teaching combines lectures, tutorials,
+practical sessions and numerical applications.
+
+Data analysis courses include Python,
+NumPy, Pandas, Matplotlib and
+Jupyter notebooks.
+
+## Teaching materials
+
+Selected educational resources may be
+made available progressively.
+
+*Historical courses are documented in
+my 2017–2020 CAMES teaching portfolio.
+The data analysis course relates to
+the 2024–2025 academic year.*
